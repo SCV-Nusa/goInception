@@ -1,0 +1,4 @@
+# Vendored third_party (vitess, etcd) is upstream code; exclude from PR CodeQL gates.
+name: "goInception CodeQL"
+paths-ignore:
+  - third_party
